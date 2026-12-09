@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
    version="1.1"
-   width="184.13606mm"
+   width="180.79851mm"
    height="57.220509mm"
-   viewBox="0 0 695.94733 216.26649"
+   viewBox="0 0 683.33294 216.26649"
    id="svg43"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
@@ -208,10 +208,10 @@
   </defs>
   <g
      id="g164"
-     transform="translate(-35.04485,-126.87008)">
+     transform="translate(-39.659215,-126.87008)">
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.377953;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       d="m 73.58323,180.40195 v 80.36501"
+       d="m 73.58323,196.40195 v 64.36501"
        id="path39-1" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
@@ -232,7 +232,7 @@
        id="path5-5" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.377953;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       d="M 122.74861,180.42545 V 292.641"
+       d="M 122.74861,202.42545 V 292.641"
        id="path39" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
@@ -294,50 +294,12 @@
        id="path5-5-9-6" />
     <path
        id="path4-9-8"
-       style="fill:#5c94cf;fill-opacity:0.580056;fill-rule:evenodd;stroke:#2b4352;stroke-width:1.2096;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
-       d="m 75.940365,213.87678 c -1.634165,0.0513 -2.868073,1.435 -3.380009,2.88769 -0.543684,1.54839 -0.479932,3.22748 -0.900459,4.80734 -0.222887,1.0666 -0.772629,2.01387 -1.381676,2.90174 -0.839051,1.32244 -1.841337,2.7842 -1.602851,4.43317 0.124841,1.23849 1.221024,2.17126 2.419389,2.32679 0.982545,0.14845 1.985949,0.008 2.957785,-0.15882 1.727372,-0.35906 3.279175,-1.40005 4.297786,-2.8365 1.491766,-1.94402 1.590103,-4.49142 1.849528,-6.82844 0.06109,-1.96204 0.172943,-4.12089 -0.983241,-5.82084 -0.729193,-1.0823 -1.976161,-1.70812 -3.276252,-1.71213 z" />
+       style="fill:#5c94cf;fill-opacity:0.580056;fill-rule:evenodd;stroke:#2b4352;stroke-width:1.41486;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 76.968608,210.04148 c -1.841295,0.0623 -3.231601,1.74249 -3.808425,3.50645 -0.612595,1.88017 -0.540763,3.91905 -1.014592,5.83744 -0.251137,1.29514 -0.870559,2.44538 -1.556804,3.5235 -0.9454,1.60581 -2.074726,3.38078 -1.806012,5.38309 0.140665,1.50386 1.375789,2.63651 2.726047,2.82537 1.107082,0.18025 2.237668,0.01 3.332684,-0.19285 1.946316,-0.436 3.694811,-1.70005 4.84253,-3.4443 1.680848,-2.36057 1.791649,-5.45382 2.083957,-8.2916 0.06883,-2.38246 0.194862,-5.0039 -1.107867,-7.06811 -0.821619,-1.3142 -2.22664,-2.07412 -3.691518,-2.07899 z" />
     <path
-       style="fill:#5c94cf;fill-opacity:0.580056;fill-rule:evenodd;stroke:#2b4352;stroke-width:0.674771;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
-       d="m 74.842666,215.34261 c -1.344189,0.53327 0.261797,0.86186 0.319759,1.68368 0.0036,0.44208 -0.317474,0.83223 -0.963159,0.92893 -1.126169,-0.01 0.504578,1.39813 -0.374834,1.89503 -1.174198,0.67951 -0.642833,1.35303 0.415369,1.20093 1.357588,-0.31158 0.824504,1.56029 -0.239103,0.81455 -1.284093,-0.47323 -1.801666,1.08719 -0.348555,1.20402 0.73689,0.11564 2.83676,0.55865 1.306309,1.66638 -0.710388,0.40509 -2.055642,-0.93023 -3.068949,-0.50805 -1.094674,0.44385 0.508097,1.30618 0.295171,2.07953 -0.362659,0.5902 -3.060279,0.42 -1.144887,0.86246 0.667124,0.067 2.938768,0.77949 1.156524,1.472 -0.561263,0.26401 -2.633693,-1.12503 -2.118377,0.58911 0.333907,1.20656 1.63957,-1.38385 2.121911,0.96288 2.403863,0.0937 0.479403,-1.01938 1.239531,-1.61443 1.166595,-0.37762 1.563289,1.87289 2.468856,0.67567 0.687119,-1.09955 -2.928793,-1.59884 -2.130327,-2.72752 0.602632,-1.14929 2.372332,0.85991 3.298721,1.20322 1.384781,-1.40844 -0.683869,-1.20229 -0.715756,-1.79529 -0.06827,-1.26928 1.103845,-0.35951 2.222613,-0.50646 0.448431,-0.7811 -1.474223,-1.55641 -2.302689,-2.01786 -1.336838,-0.51593 -0.140519,-1.66416 0.9294,-0.74905 1.259898,0.76576 2.451465,-0.16603 1.436192,-1.29624 -0.589174,-0.206 -2.216185,-0.26491 -1.223955,-1.23144 0.469333,-0.0736 1.837093,0.42617 1.256749,-0.53595 -0.999297,0.0657 -2.083415,-0.11299 -2.997746,-0.57525 -0.298465,-1.24816 1.957732,-0.25077 2.674373,-0.36762 1.24205,-0.45137 0.158229,-1.27479 -0.435748,-1.56032 -0.03236,-0.64708 0.357022,-2.01809 -0.684827,-1.0764 -0.564521,0.86125 -1.165673,0.0304 -0.895627,-0.67111 -0.312518,-0.61392 -1.022398,-0.33358 -1.496939,-0.005 z"
+       style="fill:#5c94cf;fill-opacity:0.580056;fill-rule:evenodd;stroke:#2b4352;stroke-width:0.789276;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 75.731776,211.82141 c -1.514565,0.64753 0.29498,1.04653 0.360288,2.04444 0.004,0.53681 -0.357713,1.01056 -1.085239,1.12798 -1.268911,-0.0122 0.568533,1.69771 -0.422344,2.30109 -1.323028,0.82511 -0.724312,1.64295 0.468016,1.45825 1.529663,-0.37834 0.929011,1.89463 -0.269408,0.9891 -1.446853,-0.57463 -2.030028,1.32014 -0.392734,1.462 0.83029,0.14042 3.196318,0.67836 1.471883,2.02345 -0.80043,0.49189 -2.316195,-1.12956 -3.457938,-0.61692 -1.233424,0.53896 0.572498,1.58606 0.332584,2.52512 -0.408627,0.71667 -3.44817,0.51 -1.290002,1.04727 0.751682,0.0814 3.311257,0.94651 1.303114,1.78741 -0.632403,0.32059 -2.967514,-1.36609 -2.386881,0.71534 0.376229,1.46509 1.847384,-1.68037 2.390862,1.16921 2.708553,0.11377 0.540167,-1.23782 1.396642,-1.96036 1.314461,-0.45854 1.761436,2.27419 2.781784,0.82044 0.774211,-1.33515 -3.300018,-1.94143 -2.400346,-3.31196 0.679015,-1.39555 2.673025,1.04417 3.716833,1.46105 1.560302,-1.71024 -0.770549,-1.45991 -0.806478,-2.17999 -0.07692,-1.54125 1.243758,-0.43653 2.50433,-0.61498 0.505269,-0.94846 -1.661081,-1.8899 -2.594555,-2.45023 -1.506283,-0.62648 -0.15833,-2.02074 1.047201,-0.90955 1.41959,0.92984 2.762189,-0.20161 1.61823,-1.57399 -0.663852,-0.25015 -2.497087,-0.32167 -1.379092,-1.49531 0.528822,-0.0894 2.069944,0.51749 1.416042,-0.65079 -1.125957,0.0798 -2.347487,-0.1372 -3.37771,-0.69851 -0.336295,-1.51561 2.205874,-0.30451 3.013349,-0.4464 1.399481,-0.54808 0.178285,-1.54794 -0.490978,-1.89465 -0.03646,-0.78574 0.402274,-2.45052 -0.771629,-1.30705 -0.636075,1.0458 -1.313422,0.0369 -1.009148,-0.81491 -0.35213,-0.74546 -1.151987,-0.40506 -1.686676,-0.006 z"
        id="path5-0-9" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:24px;line-height:1.4;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="61.774254"
-       y="218.83553"
-       id="text2"
-       transform="rotate(4.7250891)"><tspan
-         id="tspan2"
-         x="61.774254"
-         y="218.83553">♂</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:24px;line-height:1.4;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="708.11237"
-       y="148.70462"
-       id="text2-7"
-       transform="rotate(4.725089)"><tspan
-         id="tspan2-3"
-         x="708.11237"
-         y="148.70462">♂</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:24px;line-height:1.4;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="44.141312"
-       y="284.83313"
-       id="text4"><tspan
-         id="tspan3"
-         x="44.141312"
-         y="284.83313">♀</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:24px;line-height:1.4;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.13386;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="694.0592"
-       y="304.24231"
-       id="text4-5"><tspan
-         id="tspan3-4"
-         x="694.0592"
-         y="304.24231">♀</tspan></text>
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
        id="rect6"
@@ -707,13 +669,13 @@
        transform="translate(0,-10)"><tspan
          x="262.65012"
          y="176.31273"
-         id="tspan5"><tspan
+         id="tspan28"><tspan
            dx="0 14.664001 13.775986 9.3359985"
            style="line-height:0.6"
-           id="tspan1">germ</tspan><tspan
+           id="tspan2">germ</tspan><tspan
            dx="21.744003 2.9653397 2.3680115 2.3680038 5.9306793"
            style="font-weight:normal;font-size:10.6667px;line-height:0.6;-inkscape-font-specification:'Helvetica Neue, Normal';fill:#000000;stroke:none"
-           id="tspan4"> line</tspan></tspan></text>
+           id="tspan3"> line</tspan></tspan></text>
     <path
        style="fill:#d0bddb;fill-opacity:0.992157;stroke:#000000;stroke-width:1.33795;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
        d="m 387.13238,241.74076 c -4.84071,-9.44606 -15.67882,-16.03499 -26.36687,-14.94002 -6.00217,0.84706 -10.84171,5.80436 -11.91381,11.72552 -3.00195,10.6215 0.14589,24.19593 10.55085,29.56414 9.45781,5.03932 23.31477,3.37748 29.22822,-6.25515 3.70428,-6.16131 2.19645,-14.2989 -1.49839,-20.09449 z"
@@ -942,14 +904,14 @@
        transform="translate(-298.75955,-270.51147)"><tspan
          x="661.44"
          y="469.51596"
-         id="tspan7"><tspan
+         id="tspan30"><tspan
            style="font-size:8px"
-           id="tspan6">paternal </tspan></tspan><tspan
+           id="tspan29">paternal </tspan></tspan><tspan
          x="661.44"
          y="476.98262"
-         id="tspan9"><tspan
+         id="tspan32"><tspan
            style="font-size:8px"
-           id="tspan8">mitochondria</tspan></tspan></text>
+           id="tspan31">mitochondria</tspan></tspan></text>
     <path
        style="fill:none;fill-opacity:1;stroke:#080505;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:0.755906, 1.51181;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
        d="m 606.61461,198.00381 9.10765,12.96823"
@@ -1032,9 +994,9 @@
          transform="translate(1.2258568,82.413064)"><tspan
            x="661.46399"
            y="499.71201"
-           id="tspan11"><tspan
+           id="tspan34"><tspan
              style="font-size:8px"
-             id="tspan10">D-blastomere</tspan></tspan></text>
+             id="tspan33">D-blastomere</tspan></tspan></text>
     </g>
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
@@ -1054,14 +1016,14 @@
        transform="translate(-316.88259,-212.41465)"><tspan
          x="661.46399"
          y="499.71201"
-         id="tspan13"><tspan
+         id="tspan36"><tspan
            style="font-size:8px"
-           id="tspan12">maternal </tspan></tspan><tspan
+           id="tspan35">maternal </tspan></tspan><tspan
          x="661.46399"
          y="507.17867"
-         id="tspan15"><tspan
+         id="tspan38"><tspan
            style="font-size:8px"
-           id="tspan14">mitochondria</tspan></tspan></text>
+           id="tspan37">mitochondria</tspan></tspan></text>
     <path
        style="fill:none;fill-opacity:1;stroke:#080505;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:0.755906, 1.51181;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
        d="M 369.67715,265.50601 364.3108,277.6079"
@@ -1204,7 +1166,7 @@
        id="path149-6-9-3" />
     <path
        style="fill:none;fill-opacity:0.992157;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:1.51181, 3.02362;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker150-2-4);paint-order:stroke fill markers"
-       d="m 638.03199,168.89592 27.88245,-0.0995"
+       d="m 638.03199,168.89592 19.88245,-0.0995"
        id="path149-6-9-8" />
     <path
        style="fill:none;fill-opacity:0.992157;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:1.51181, 3.02362;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker150-2-4-4);paint-order:stroke fill markers"
@@ -1236,34 +1198,34 @@
        x="432.12927"
        y="567.94281"
        id="text151"
-       transform="translate(220.00956,-245.90692)"><tspan
+       transform="translate(220.20311,-245.90692)"><tspan
          x="432.12927"
          y="567.94281"
-         id="tspan17"><tspan
+         id="tspan40"><tspan
            style="font-size:10.6667px;text-align:center;text-anchor:middle"
-           id="tspan16">female </tspan></tspan><tspan
+           id="tspan39">female </tspan></tspan><tspan
          x="432.12927"
          y="578.60948"
-         id="tspan19"><tspan
+         id="tspan42"><tspan
            style="font-size:10.6667px;text-align:center;text-anchor:middle"
-           id="tspan18">development</tspan></tspan></text>
+           id="tspan41">development</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;line-height:1;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;letter-spacing:0px;text-anchor:start;white-space:pre;inline-size:65.9294;fill:#070303;fill-opacity:1;stroke:none;stroke-width:1.51181;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:1.51181, 3.02362;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
        x="569.47516"
        y="568.09369"
        id="text152"
-       transform="translate(97.848615,-396.45495)"><tspan
+       transform="translate(89.848615,-396.45495)"><tspan
          x="569.47516"
          y="568.09369"
-         id="tspan21"><tspan
+         id="tspan44"><tspan
            style="font-size:10.6667px;text-align:center;text-anchor:middle"
-           id="tspan20">male </tspan></tspan><tspan
+           id="tspan43">male </tspan></tspan><tspan
          x="569.47516"
          y="578.76036"
-         id="tspan23"><tspan
+         id="tspan46"><tspan
            style="font-size:10.6667px;text-align:center;text-anchor:middle"
-           id="tspan22">development</tspan></tspan></text>
+           id="tspan45">development</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;line-height:0.9;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;letter-spacing:0px;text-anchor:start;fill:#060202;fill-opacity:1;stroke:none;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:0.755906, 1.51181;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers"
@@ -1296,56 +1258,57 @@
        id="path140-93-1-4" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:0.6;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;white-space:pre;inline-size:50.4951;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       x="522.32001"
-       y="256.42401"
-       id="text6-0"
-       transform="translate(-448.96646,-87.80799)"><tspan
-         x="522.32001"
-         y="256.42401"
-         id="tspan25"><tspan
-   style="font-size:10.6667px;fill:#000000;stroke:none"
-   id="tspan24">somatic</tspan><tspan
-   y="256.42401"
-   id="tspan26"> </tspan></tspan><tspan
-         x="522.32001"
-         y="266.11558"
-         id="tspan28"><tspan
-           style="font-size:10.6667px;fill:#000000;stroke:none"
-           id="tspan27">line</tspan></tspan></text>
-    <rect
-       style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.377953;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-       id="rect76"
-       width="42.69405"
-       height="21.323624"
-       x="51.858414"
-       y="159.05066"
-       ry="4.5313368" />
-    <g
-       id="g76"
-       transform="translate(-140,-0.71286011)">
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:0.6;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;white-space:pre;inline-size:50.4951;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.755906;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-         x="522.32001"
-         y="256.42401"
-         id="text6-0-9"
-         transform="translate(-259.53712,-79.80799)"><tspan
-           x="522.32001"
-           y="256.42401"
-           id="tspan31"><tspan
-   style="font-size:10.6667px;fill:#000000;stroke:none"
-   id="tspan29">germ</tspan> <tspan
-   style="font-size:10.6667px;fill:#000000;stroke:none"
-   id="tspan30">line</tspan></tspan></text>
-      <rect
-         style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.377953;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
-         id="rect76-9"
-         width="49.732281"
-         height="13.998093"
-         x="237.99281"
-         y="167.08905"
-         ry="4.5313368" />
-    </g>
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;line-height:1;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;white-space:pre;inline-size:57.913;fill:none;fill-rule:evenodd;stroke:#cccccc;stroke-width:2.26772;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="48.14447"
+       y="176.77473"
+       id="text24"
+       transform="translate(25.310903,-2)"><tspan
+         x="48.14447"
+         y="176.77473"
+         id="tspan48"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan47">Somatic</tspan><tspan
+           y="176.77473"
+           id="tspan49"> </tspan></tspan><tspan
+         x="48.14447"
+         y="187.44144"
+         id="tspan51"><tspan
+           style="fill:#000000;stroke:none"
+           id="tspan50">line</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;line-height:1;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;white-space:pre;inline-size:34.0991;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.26772;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="105.46498"
+       y="166.89561"
+       id="text25"
+       transform="translate(17.081099,7.8791199)"><tspan
+         x="105.46498"
+         y="166.89561"
+         id="tspan52">Germ<tspan
+   y="166.89561"
+   id="tspan53"> </tspan></tspan><tspan
+         x="105.46498"
+         y="177.56232"
+         id="tspan54">line</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;line-height:1;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.26772;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="-215.43651"
+       y="47.275238"
+       id="text26"
+       transform="rotate(-90)"><tspan
+         id="tspan26"
+         x="-215.43651"
+         y="47.275238">Males</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;line-height:1;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.26772;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:16.2;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="-278.23438"
+       y="47.275238"
+       id="text27"
+       transform="rotate(-90)"><tspan
+         id="tspan27"
+         x="-278.23438"
+         y="47.275238">Females</tspan></text>
   </g>
 </svg>
