@@ -7,11 +7,9 @@ Companion of [fastPlot-bio](https://github.com/oscarwallnoefer/fastPlot-bio).
 
 | **Doubly uniparental inheritance** | **Eukaryogenesis** |
 |:---:|:---:|
-| <a href="doubly-uniparental-inheritance.svg"><img src="doubly-uniparental-inheritance.svg" width="400" height="300"></a> | <a 
-href="eukaryogenesis.svg"><img src="eukaryogenesis.svg" width="400" height="300"></a> |
+| <a href="doubly-uniparental-inheritance.svg"><img src="doubly-uniparental-inheritance.svg" width="400" height="300"></a> | <a href="eukaryogenesis.svg"><img src="eukaryogenesis.svg" width="400" height="300"></a> |
 | **smithRNA distribution in Metazoa** | **Bivalves and gene network** |
-| <a href="metazoa-smithRNA-distribution.svg"><img src="metazoa-smithRNA-distribution.svg" width="400" height="300"></a> | <a 
-href="bivalves-and-gene-network.svg"><img src="bivalves-and-gene-network.svg" width="400" height="300"></a> |
+| <a href="metazoa-smithRNA-distribution.svg"><img src="metazoa-smithRNA-distribution.svg" width="400" height="300"></a> | <a href="bivalves-and-gene-network.svg"><img src="bivalves-and-gene-network.svg" width="400" height="300"></a> |
 | **Orthogroups** | |
 | <a href="orthogroups.svg"><img src="orthogroups.svg" width="400" height="300"></a> | |
 
