@@ -5,11 +5,11 @@ Companion of [fastPlot-bio](https://github.com/oscarwallnoefer/fastPlot-bio).
 
 ## Gallery
 
-| **Doubly uniparental inheritance** | **Eukaryogenesis** |
+| **Doubly Uniparental Inheritance** | **Eukaryogenesis** |
 |:---:|:---:|
 | <a href="doubly-uniparental-inheritance.svg"><img src="doubly-uniparental-inheritance.svg" width="400" height="300"></a> | <a href="eukaryogenesis.svg"><img src="eukaryogenesis.svg" width="400" height="300"></a> |
-| **smithRNA distribution in Metazoa°** | **Bivalves and gene network** |
-| <a href="metazoa-smithRNA-distribution.svg"><img src="metazoa-smithRNA-distribution.svg" width="400" height="300"></a> | <a href="bivalves-and-gene-network.svg"><img src="bivalves-and-gene-network.svg" width="400" height="300"></a> |
+| **Bivalves and gene network** |
+| <a href="bivalves-and-gene-network.svg"><img src="bivalves-and-gene-network.svg" width="400" height="300"></a> |
 | **Orthogroups** | **Differential expression**|
 | <a href="orthogroups.svg"><img src="orthogroups.svg" width="400" height="300"></a> | <a href="differential_expression.svg"><img src="differential_expression.svg" width="400" height="300"></a>  |
 | **Gene enrichment** | |
