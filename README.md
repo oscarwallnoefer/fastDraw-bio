@@ -12,7 +12,8 @@ Companion of [fastPlot-bio](https://github.com/oscarwallnoefer/fastPlot-bio).
 | <a href="metazoa-smithRNA-distribution.svg"><img src="metazoa-smithRNA-distribution.svg" width="400" height="300"></a> | <a href="bivalves-and-gene-network.svg"><img src="bivalves-and-gene-network.svg" width="400" height="300"></a> |
 | **Orthogroups** | **Differential expression**|
 | <a href="orthogroups.svg"><img src="orthogroups.svg" width="400" height="300"></a> | <a href="differential_expression.svg"><img src="differential_expression.svg" width="400" height="300"></a>  |
-
+| **Gene enrichment** | |
+| <a href="go_enrichment.svg"><img src="go_enrichment.svg" width="400" height="300"></a> | |
 
 ## License and citation
 
