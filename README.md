@@ -19,6 +19,3 @@ All figures are released under [CC BY 4.0](https://creativecommons.org/licenses/
 
 Please cite: Wallnoefer O., *fastDraw-bio*, https://github.com/oscarwallnoefer/fastDraw-bio
 (or the original paper, when indicated).
-
-°Silhouettes adapted from [PhyloPic](https://www.phylopic.org/) (CC0).
-
